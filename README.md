@@ -72,3 +72,7 @@ Complete API testing collection with:
 
 
 **Note:** This test is designed to evaluate your practical Laravel skills in a realistic scenario and your ability to learn and to communicate and exmplain your code. Finishing the work is not a strong requirement.
+
+
+
+
